@@ -57,13 +57,17 @@ function App() {
 
      <p>{search}</p>
 
-    <ul>
+    <div>
     {filteredUsers.map(item => (
-      <li key = {item.id}>{item.name}</li>
+      <div style={{border: "2px black solid" , margin: "20px", padding:"30px", width:"30vh"}}>
+      <p key = {item.id}>Name: {item.name}</p>
+      <p key = {item.id}>Email: {item.email}</p>
+      <p key = {item.id}> Address: {item.address.city}</p>
+    </div>
     ))}
-    </ul>
-
-    </>
+    </div>
+</>
+    
   )
 }
 
